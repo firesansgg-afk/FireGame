@@ -1,0 +1,444 @@
+/* Базовые стили и сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-main: #111111;
+    --card-bg: #000000;
+    --brand-red: #E60000;
+    --brand-red-hover: #b80000;
+    --text-white: #FFFFFF;
+    --text-gray: #AAAAAA;
+    --input-bg: #1a1a1a;
+    --border-color: #E60000;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-white);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Навигация (Header / Nav) */
+.header-nav {
+    background-color: var(--card-bg);
+    border-bottom: 2px solid var(--border-color);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--brand-red);
+    font-size: 2rem;
+    font-weight: 900;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 1.8rem;
+}
+
+.nav-item .nav-link {
+    color: var(--text-white);
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: color 0.2s ease;
+}
+
+.nav-item .nav-link:hover,
+.nav-item .nav-link.active {
+    color: var(--brand-red);
+    font-weight: 600;
+}
+
+/* Контейнер контента */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+}
+
+/* Заголовки */
+.page-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    padding: 0.65rem 1.4rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-danger {
+    background-color: var(--brand-red);
+    color: var(--text-white);
+}
+
+.btn-danger:hover {
+    background-color: var(--brand-red-hover);
+}
+
+.btn-outline-danger {
+    background-color: transparent;
+    color: var(--brand-red);
+    border: 2px solid var(--brand-red);
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--brand-red);
+    color: var(--text-white);
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+/* Hero секция */
+.hero-box {
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 3rem 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.hero-title {
+    font-size: 2.6rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    margin-bottom: 0.8rem;
+}
+
+.hero-desc {
+    color: var(--text-gray);
+    font-size: 1.05rem;
+    margin-bottom: 1.8rem;
+    max-width: 800px;
+}
+
+/* Карточки игр (Сетка) */
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 2rem;
+}
+
+.game-card {
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.game-card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background-color: #222;
+}
+
+.game-card-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.game-card-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.game-card-genre {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+}
+
+.rating-stars {
+    color: var(--brand-red);
+    font-size: 1.1rem;
+    margin-bottom: 1.2rem;
+}
+
+.game-card .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* Страница каталога */
+.catalog-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 2.5rem;
+}
+
+.filter-sidebar {
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 1.5rem;
+    height: fit-content;
+}
+
+.filter-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid #333;
+}
+
+.filter-group-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 1.2rem 0 0.8rem;
+}
+
+.filter-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.6rem;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.filter-checkbox input[type="checkbox"] {
+    accent-color: var(--brand-red);
+    width: 16px;
+    height: 16px;
+}
+
+.catalog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.sort-select {
+    background-color: var(--bg-main);
+    color: var(--text-white);
+    border: 1px solid var(--border-color);
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+/* Карточки жанров */
+.genres-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.genre-card {
+    position: relative;
+    height: 220px;
+    border-radius: 16px;
+    border: 2px solid var(--border-color);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.5rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #222;
+}
+
+.genre-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.45) 100%);
+    z-index: 1;
+}
+
+.genre-card > * {
+    position: relative;
+    z-index: 2;
+}
+
+.genre-name {
+    color: var(--brand-red);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.genre-desc {
+    color: var(--text-white);
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+}
+
+.genre-card .btn {
+    align-self: flex-start;
+    padding: 0.45rem 1.1rem;
+    font-size: 0.9rem;
+}
+
+/* Страница поиска */
+.search-form-box {
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 3rem;
+}
+
+.search-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-control {
+    background-color: var(--input-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-white);
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+}
+
+.form-control::placeholder {
+    color: var(--text-gray);
+}
+
+/* Страница Вход / Регистрация */
+.auth-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.auth-box {
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2.5rem;
+}
+
+.auth-title {
+    color: var(--brand-red);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.8rem;
+}
+
+.form-group {
+    margin-bottom: 1.3rem;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    color: var(--text-white);
+}
+
+/* Страница отдельной игры */
+.breadcrumbs {
+    display: flex;
+    list-style: none;
+    gap: 0.5rem;
+    color: var(--text-gray);
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.breadcrumbs a {
+    color: var(--brand-red);
+    text-decoration: none;
+}
+
+.game-details-layout {
+    display: grid;
+    grid-template-columns: 480px 1fr;
+    gap: 3rem;
+}
+
+.game-poster {
+    width: 100%;
+    border-radius: 16px;
+    border: 2px solid var(--border-color);
+    object-fit: cover;
+    background-color: #222;
+}
+
+.game-info-box h1 {
+    font-size: 2.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.game-specs {
+    margin: 1.5rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    border-top: 1px solid #333;
+    padding-top: 1.2rem;
+}
+
+.game-features-list {
+    margin: 1rem 0 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 1rem;
+}

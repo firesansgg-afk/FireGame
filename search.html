@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FireGame — Поиск</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">FireGame</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Главная</a></li>
+                    <li class="nav-item"><a href="catalog.html" class="nav-link">Каталог</a></li>
+                    <li class="nav-item"><a href="genres.html" class="nav-link">Жанры</a></li>
+                    <li class="nav-item"><a href="search.html" class="nav-link active">Поиск</a></li>
+                    <li class="nav-item"><a href="login.html" class="nav-link">Вход / регистрация</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Поиск игр</h1>
+
+        <section class="search-form-box">
+            <form id="searchForm" class="search-input-group" onsubmit="event.preventDefault();">
+                <label for="searchInput" class="form-label" style="display:none;">Название игры</label>
+                <input type="text" id="searchInput" class="form-control" placeholder="Введите название игры..." autocomplete="off">
+                <button type="submit" class="btn btn-danger" style="align-self: flex-start;">Найти</button>
+            </form>
+        </section>
+
+        <section>
+            <h2 class="section-title">Результаты поиска</h2>
+            <div class="games-grid">
+                <article class="game-card">
+                    <div class="game-card-body">
+                        <h3 class="game-card-title">Cyberpunk 2077</h3>
+                        <p class="game-card-genre">RPG / Экшен</p>
+                        <a href="game.html" class="btn btn-danger">Подробнее</a>
+                    </div>
+                </article>
+                <article class="game-card">
+                    <div class="game-card-body">
+                        <h3 class="game-card-title">Minecraft</h3>
+                        <p class="game-card-genre">Песочница / Приключения</p>
+                        <a href="game.html" class="btn btn-danger">Подробнее</a>
+                    </div>
+                </article>
+                <article class="game-card">
+                    <div class="game-card-body">
+                        <h3 class="game-card-title">GTA V</h3>
+                        <p class="game-card-genre">Экшен / Открытый мир</p>
+                        <a href="game.html" class="btn btn-danger">Подробнее</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FireGame — Вход и регистрация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">FireGame</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Главная</a></li>
+                    <li class="nav-item"><a href="catalog.html" class="nav-link">Каталог</a></li>
+                    <li class="nav-item"><a href="genres.html" class="nav-link">Жанры</a></li>
+                    <li class="nav-item"><a href="search.html" class="nav-link">Поиск</a></li>
+                    <li class="nav-item"><a href="login.html" class="nav-link active">Вход / регистрация</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="auth-grid">
+            <!-- Форма авторизации -->
+            <section class="auth-box">
+                <h2 class="auth-title">Вход</h2>
+                <form id="loginForm" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="loginEmail" class="form-label">Email</label>
+                        <input type="email" id="loginEmail" name="email" class="form-control" placeholder="Введите email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword" class="form-label">Пароль</label>
+                        <input type="password" id="loginPassword" name="password" class="form-control" placeholder="Введите пароль" required>
+                    </div>
+                    <button type="submit" class="btn btn-danger btn-block">Войти</button>
+                </form>
+            </section>
+
+            <!-- Форма регистрации -->
+            <section class="auth-box">
+                <h2 class="auth-title">Регистрация</h2>
+                <form id="registerForm" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="regUsername" class="form-label">Имя пользователя</label>
+                        <input type="text" id="regUsername" name="username" class="form-control" placeholder="Введите имя" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regEmail" class="form-label">Email</label>
+                        <input type="email" id="regEmail" name="email" class="form-control" placeholder="Введите email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPassword" class="form-label">Пароль</label>
+                        <input type="password" id="regPassword" name="password" class="form-control" placeholder="Придумайте пароль" required>
+                    </div>
+                    <button type="submit" class="btn btn-danger btn-block">Зарегистрироваться</button>
+                </form>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
