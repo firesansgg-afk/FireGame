@@ -11,9 +11,7 @@
     <header class="header-nav">
         <div class="nav-container">
             <a href="index.html" class="logo">FireGame</a>
-            <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <label for="menu-toggle" class="menu-button" aria-label="Открыть или закрыть меню">☰</label>
-            <nav class="site-navigation" aria-label="Основная навигация">
+            <nav>
                 <ul class="nav-menu">
                     <li class="nav-item"><a href="index.html" class="nav-link active">Главная</a></li>
                     <li class="nav-item"><a href="catalog.html" class="nav-link">Каталог</a></li>
@@ -33,39 +31,47 @@
         </section>
         <section>
             <h2 class="section-title">Популярные игры</h2>
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                <div class="col">
-                    <article class="game-card h-100">
-                        <img src="images/cyberpunk.jpg" alt="Cyberpunk 2077" class="game-card-img">
-                        <div class="game-card-body">
-                            <h3 class="game-card-title">Cyberpunk 2077</h3>
-                            <p class="game-card-genre">Ролевая игра с открытым миром в футуристическом городе.</p>
+            <div id="popularGames" class="carousel slide game-carousel" data-bs-ride="carousel" data-bs-interval="4500">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#popularGames" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Cyberpunk 2077"></button>
+                    <button type="button" data-bs-target="#popularGames" data-bs-slide-to="1" aria-label="Minecraft"></button>
+                    <button type="button" data-bs-target="#popularGames" data-bs-slide-to="2" aria-label="GTA V"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/cyberpunk.jpg" class="d-block w-100 carousel-game-img" alt="Cyberpunk 2077">
+                        <div class="carousel-caption">
+                            <h3>Cyberpunk 2077</h3>
+                            <p>Ролевая игра в футуристическом городе.</p>
                             <a href="game.html" class="btn btn-danger">Подробнее</a>
                         </div>
-                    </article>
-                </div>
-                <div class="col">
-                    <article class="game-card h-100">
-                        <img src="images/minecraft.jpg" alt="Minecraft" class="game-card-img">
-                        <div class="game-card-body">
-                            <h3 class="game-card-title">Minecraft</h3>
-                            <p class="game-card-genre">Популярная игра-песочница с практически неограниченными возможностями.</p>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/minecraft.jpg" class="d-block w-100 carousel-game-img" alt="Minecraft">
+                        <div class="carousel-caption">
+                            <h3>Minecraft</h3>
+                            <p>Стройте и исследуйте новые миры.</p>
                             <a href="game.html" class="btn btn-danger">Подробнее</a>
                         </div>
-                    </article>
-                </div>
-                <div class="col">
-                    <article class="game-card h-100">
-                        <img src="images/gta5.jpg" alt="GTA V" class="game-card-img">
-                        <div class="game-card-body">
-                            <h3 class="game-card-title">GTA V</h3>
-                            <p class="game-card-genre">Экшен с открытым миром, большим количеством заданий и возможностей.</p>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/gta5.jpg" class="d-block w-100 carousel-game-img" alt="GTA V">
+                        <div class="carousel-caption">
+                            <h3>GTA V</h3>
+                            <p>Приключения в большом открытом мире.</p>
                             <a href="game.html" class="btn btn-danger">Подробнее</a>
                         </div>
-                    </article>
+                    </div>
                 </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#popularGames" data-bs-slide="prev" aria-label="Предыдущая игра">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#popularGames" data-bs-slide="next" aria-label="Следующая игра">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
             </div>
         </section>
     </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
