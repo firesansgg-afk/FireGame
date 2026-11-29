@@ -11,7 +11,9 @@
     <header class="header-nav">
         <div class="nav-container">
             <a href="index.html" class="logo">FireGame</a>
-            <nav>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-button" aria-label="Открыть или закрыть меню">☰</label>
+            <nav class="site-navigation" aria-label="Основная навигация">
                 <ul class="nav-menu">
                     <li class="nav-item"><a href="index.html" class="nav-link">Главная</a></li>
                     <li class="nav-item"><a href="catalog.html" class="nav-link">Каталог</a></li>
@@ -22,10 +24,8 @@
             </nav>
         </div>
     </header>
-
     <main class="container">
         <h1 class="page-title">Поиск игр</h1>
-
         <section class="search-form-box">
             <form id="searchForm" class="search-input-group" onsubmit="event.preventDefault();">
                 <label for="searchInput" class="form-label" style="display:none;">Название игры</label>
@@ -33,7 +33,6 @@
                 <button type="submit" class="btn btn-danger" style="align-self: flex-start;">Найти</button>
             </form>
         </section>
-
         <section>
             <h2 class="section-title">Результаты поиска</h2>
             <div class="games-grid">
