@@ -471,3 +471,44 @@ body {
 .btn:hover {
     transform: translateY(-3px);
 }
+
+/* Bootstrap */
+.container {
+    max-width: 1200px;
+}
+
+.btn {
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.form-control {
+    background-color: #222;
+    color: white;
+    border: 1px solid red;
+}
+
+.form-control:focus {
+    background-color: #222;
+    color: white;
+    border-color: red;
+    box-shadow: 0 0 5px red;
+}
+
+
+.game-card .btn {
+    align-self: stretch;
+}
+
+@media (max-width: 768px) {
+    .catalog-layout,
+    .auth-grid,
+    .game-details-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
